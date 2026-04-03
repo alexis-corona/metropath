@@ -1,0 +1,184 @@
+line,origin,destination,distance
+1,Pantitlán,Zaragoza,1320
+1,Zaragoza,Gomez Farías,762
+1,Gomez Farías,Boulevard Puerto Aéreo,611
+1,Boulevard Puerto Aéreo,Balbuena,595
+1,Balbuena,Moctezuma,703
+1,Moctezuma,San Lázaro,478
+1,San Lázaro,Candelaria,866
+1,Candelaria,Merced,698
+1,Merced,Pino Suárez,745
+1,Pino Suárez,Isabel La Católica,382
+1,Isabel La Católica,Salto del Agua,445
+1,Salto del Agua,Balderas,458
+1,Balderas,Cuauhtémoc,409
+1,Cuauhtémoc,Insurgentes,793
+1,Insurgentes,Sevilla,645
+1,Sevilla,Chapultepec,501
+1,Chapultepec,Juanacatlán,973
+1,Juanacatlán,Tacubaya,1158
+1,Tacubaya,Observatorio,1262
+2,Cuatro Caminos,Panteones,1639
+2,Panteones,Tacuba,1416
+2,Tacuba,Cuitláhuac,637
+2,Cuitláhuac,Popotla,620
+2,Popotla,Colegio Militar,462
+2,Colegio Militar,Normal,516
+2,Normal,San Cosme,657
+2,San Cosme,Revolución,537
+2,Revolución,Hidalgo,587
+2,Hidalgo,Bellas Artes,447
+2,Bellas Artes,Allende,387
+2,Allende,Zócalo/Tenochtitlan,602
+2,Zócalo/Tenochtitlan,Pino Suárez,745
+2,Pino Suárez,San Antonio Abad,817
+2,San Antonio Abad,Chabacano,642
+2,Chabacano,Viaducto,774
+2,Viaducto,Xola,490
+2,Xola,Villa de Cortés,698
+2,Villa de Cortés,Nativitas,750
+2,Nativitas,Portales,924
+2,Portales,Ermita,748
+2,Ermita,General Anaya,838
+2,General Anaya,Tasqueña,1330
+3,Indios Verdes,Deportivo 18 de Marzo,1166
+3,Deportivo 18 de Marzo,Potrero,966
+3,Potrero,La Raza,1106
+3,La Raza,Tlatelolco,1445
+3,Tlatelolco,Guerrero,1042
+3,Guerrero,Hidalgo,702
+3,Hidalgo,Juárez,251
+3,Juárez,Balderas,659
+3,Balderas,Niños Héroes/Poder Judicial CDMX,665
+3,Niños Héroes/Poder Judicial CDMX,Hospital General,559
+3,Hospital General,Centro Médico,653
+3,Centro Médico,Etiopía/Plaza de la Transparencia,1119
+3,Etiopía/Plaza de la Transparencia,Eugenia,950
+3,Eugenia,División del Norte,715
+3,División del Norte,Zapata,794
+3,Zapata,Coyoacán,1153
+3,Coyoacán,Viveros/Derechos Humanos,908
+3,Viveros/Derechos Humanos,Miguel Ángel de Quevedo,824
+3,Miguel Ángel de Quevedo,Copilco,1295
+3,Copilco,Universidad,1306
+4,Santa Anita,Jamaica,758
+4,Jamaica,Fray Servando,1033
+4,Fray Servando,Candelaria,633
+4,Candelaria,Morelos,1062
+4,Morelos,Canal del Norte,910
+4,Canal del Norte,Consulado,884
+4,Consulado,Bondojito,645
+4,Bondojito,Talismán,959
+4,Talismán,Martín Carrera,1129
+5,Politécnico,Instituto del Petróleo,1188
+5,Instituto del Petróleo,Autobuses del Norte,1067
+5,Autobuses del Norte,La Raza,975
+5,La Raza,Misterios,892
+5,Misterios,Valle Gómez,969
+5,Valle Gómez,Consulado,679
+5,Consulado,Eduardo Molina,815
+5,Eduardo Molina,Aragón,860
+5,Aragón,Oceanía,1219
+5,Oceanía,Terminal Aérea,1174
+5,Terminal Aérea,Hangares,1153
+5,Hangares,Pantitlán,1644
+6,El Rosario,Tezozómoc,1257
+6,Tezozómoc,UAM Azcapotzalco,973
+6,UAM Azcapotzalco,Ferrería/Arena Ciudad de México,1173
+6,Ferrería/Arena Ciudad de México,Norte 45,1072
+6,Norte 45,Vallejo,660
+6,Vallejo,Instituto del Petróleo,755
+6,Instituto del Petróleo,Lindavista,1258
+6,Lindavista,Deportivo 18 de Marzo,1075
+6,Deportivo 18 de Marzo,La Villa/Basílica,570
+6,La Villa/Basílica,Martín Carrera,1141
+7,El Rosario,Aquiles Serdán,1615
+7,Aquiles Serdán,Camarones,1402
+7,Camarones,Refinería,952
+7,Refinería,Tacuba,1295
+7,Tacuba,San Joaquín,1433
+7,San Joaquín,Polanco,1163
+7,Polanco,Auditorio,812
+7,Auditorio,Constituyentes,1430
+7,Constituyentes,Tacubaya,1005
+7,Tacubaya,San Pedro de Los Pinos,1084
+7,San Pedro de Los Pinos,San Antonio,606
+7,San Antonio,Mixcoac,788
+7,Mixcoac,Barranca del Muerto,1476
+8,Garibaldi/Lagunilla,Bellas Artes,634
+8,Bellas Artes,San Juan de Letrán,456
+8,San Juan de Letrán,Salto del Agua,292
+8,Salto del Agua,Doctores,564
+8,Doctores,Obrera,761
+8,Obrera,Chabacano,1143
+8,Chabacano,La Viga,843
+8,La Viga,Santa Anita,633
+8,Santa Anita,Coyuya,968
+8,Coyuya,Iztacalco,993
+8,Iztacalco,Apatlaco,910
+8,Apatlaco,Aculco,534
+8,Aculco,Escuadrón 201,789
+8,Escuadrón 201,Atlalilco,1738
+8,Atlalilco,Iztapalapa,732
+8,Iztapalapa,Cerro de la Estrella,717
+8,Cerro de la Estrella,UAM-I,1135
+8,UAM-I,Constitución de 1917,1137
+9,Pantitlán,Puebla,1380
+9,Puebla,Ciudad Deportiva,800
+9,Ciudad Deportiva,Velódromo,1110
+9,Velódromo,Mixhiuca,821
+9,Mixhiuca,Jamaica,942
+9,Jamaica,Chabacano,1031
+9,Chabacano,Lázaro Cárdenas,1000
+9,Lázaro Cárdenas,Centro Médico,1059
+9,Centro Médico,Chilpancingo,1152
+9,Chilpancingo,Patriotismo,955
+9,Patriotismo,Tacubaya,1133
+A,Pantitlán,Agrícola Oriental,1409
+A,Agrícola Oriental,Canal de San Juan,1093
+A,Canal de San Juan,Tepalcates,1456
+A,Tepalcates,Guelatao,1161
+A,Guelatao,Peñón Viejo,2206
+A,Peñón Viejo,Acatitla,1379
+A,Acatitla,Santa Marta,1100
+A,Santa Marta,Los Reyes,1783
+A,Los Reyes,La Paz,1956
+B,Ciudad Azteca,Plaza Aragón,574
+B,Plaza Aragón,Olímpica,709
+B,Olímpica,Ecatepec,596
+B,Ecatepec,Múzquiz,1485
+B,Múzquiz,Río de los Remedios,1155
+B,Río de los Remedios,Impulsora,436
+B,Impulsora,Nezahualcóyotl,1393
+B,Nezahualcóyotl,Villa de Aragón,1335
+B,Villa de Aragón,Bosque de Aragón,784
+B,Bosque de Aragón,Deportivo Oceanía,1165
+B,Deportivo Oceanía,Oceanía,863
+B,Oceanía,Romero Rubio,809
+B,Romero Rubio,Ricardo Flores Magon,908
+B,Ricardo Flores Magon,San Lázaro,907
+B,San Lázaro,Morelos,1296
+B,Morelos,Tepito,498
+B,Tepito,Lagunilla,611
+B,Lagunilla,Garibaldi/Lagunilla,474
+B,Garibaldi/Lagunilla,Guerrero,757
+B,Guerrero,Buenavista,521
+12,Tláhuac,Tlaltenco,1298
+12,Tlaltenco,Zapotitlán,1115
+12,Zapotitlán,Nopalera,1276
+12,Nopalera,Olivos,1360
+12,Olivos,Tezonco,490
+12,Tezonco,Periferico Oriente,1545
+12,Periferico Oriente,Calle 11,1111
+12,Calle 11,Lomas Estrella,906
+12,Lomas Estrella,San Andres Tomatlán,1060
+12,San Andres Tomatlán,Culhuacán,990
+12,Culhuacán,Atlalilco,1671
+12,Atlalilco,Mexicaltzingo,1922
+12,Mexicaltzingo,Ermita,1805
+12,Ermita,Eje Central,895
+12,Eje Central,Parque de los Venados,1280
+12,Parque de los Venados,Zapata,563
+12,Zapata,Hospital 20 de Noviembre,450
+12,Hospital 20 de Noviembre,Insurgentes Sur,725
+12,Insurgentes Sur,Mixcoac,651

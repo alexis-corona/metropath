@@ -1,0 +1,17 @@
+# Virtual Environment (located at the root)
+venv/
+ENV/
+env/
+
+# Python Bytecode (all folders, including src/)
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated Files (inside the src/ folder)
+src/route.html
+
+# Operating System Files & Logs
+.DS_Store
+pip-log.txt
