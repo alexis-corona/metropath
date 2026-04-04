@@ -4,10 +4,11 @@ Metropath is a Python-based command-line tool designed to find the most efficien
 
 ## Features
 
-- **Shortest Path Calculation**: Uses Dijkstra's algorithm via NetworkX to find the quickest route based on real track distance.
-- **Interactive Map Generation**: Automatically creates an HTML map using Folium, highlighting the calculated route with official line colors.
-- **Station Normalization**: Smart text processing that handles accents and case sensitivity for easy station searching.
-- **Modular Architecture**: Clean separation between data processing and application logic.
+- **Shortest Path Calculation:** Uses Dijkstra's algorithm via NetworkX to find the quickest route based on real track distance.
+- **Interactive Map Generation:** Automatically creates an HTML map using Folium, highlighting the calculated route with official line colors.
+- **Internationalization (i18n):** Full support for English and Spanish interfaces, including dynamic unit conversion between Metric (km) and Imperial (miles) systems.
+- **Station Normalization:** Smart text processing that handles accents and case sensitivity for easy station searching.
+- **Modular Architecture:** Clean separation between data processing and application logic.
 
 ## Project Structure
 
@@ -22,38 +23,38 @@ Metropath is a Python-based command-line tool designed to find the most efficien
 
 ## How to Use
 
-1. **Clone the Repository**: 
+1. **Clone the Repository:** 
    ```bash
    git clone https://github.com/alexis-corona/metropath.git
    cd metropath
    ```
 
-2. **Set Up a Virtual Environment** (Recommended):
+2. **Set Up a Virtual Environment (Recommended):** 
    ```bash
    python3 -m venv venv
    source venv/bin/activate
    ```
 
-3. **Install Dependencies**:
+3. **Install Dependencies:**
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Run the Program**:
+4. **Run the Program:**
    Execute the script from the root directory:
    ```bash
    python3 src/main.py
    ```
 
-5. **Find a Route**:
-   - Enter the **ORIGIN** station name (e.g., "Universidad").
-   - Enter the **DESTINATION** station name (e.g., "Bellas Artes").
+5. **Find a Route:**
+   - Enter the **origin** station name (e.g., "Universidad").
+   - Enter the **destination** station name (e.g., "Bellas Artes").
 
-6. **View the Results**:
+6. **View the Results:**
    - The terminal will display the number of stations, total distance, and the step-by-step route.
    - An interactive map named `route.html` will be generated and **automatically opened** in your default web browser.
 
-7. **Exit**: Type `exit` at any time to close the application.
+7. **Exit:** Type `exit` at any time to close the application.
 
 ---
 Developed by [Alexis Corona](https://github.com/alexis-corona).
