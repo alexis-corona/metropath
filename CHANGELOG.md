@@ -1,9 +1,15 @@
 # Changelog
 
+## [1.1.1] - 2026-04-11
+
+### Fixed
+- **Version Consistency:** Synchronized version metadata across all Python file headers to match the current release.
+- **Documentation Cleanup:** Removed redundant status labels and updated internal comments for better readability.
+
 ## [1.1.0] - 2026-04-04
 ### Added
 - **Internationalization (i18n):** Full support for English and Spanish interfaces, allowing users to interact with the tool in their preferred language.
-- **Dynamic Unit Conversion:** Implementation of a toggle between Metric (km) and Imperial (miles) systems based on language selection.
+- **Dynamic Unit Conversion:** Implementation of a toggle between Metric (km) and Imperial (mi) systems based on language selection.
 - **Bilingual Dictionary:** New translation layer for prompts, error messages, and route summaries.
 
 ### Changed

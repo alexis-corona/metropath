@@ -6,7 +6,7 @@
  * to ensure robust station name matching.
  *
  * Author: Alexis Corona
- * Version: 1.0.0 (stable)
+ * Version: 1.1.1
  """
 
 import os

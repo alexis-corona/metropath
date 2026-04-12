@@ -5,7 +5,7 @@
  * and generates the interactive Folium map with the resulting route.
  *
  * Author: Alexis Corona
- * Version: 1.0.0 (stable)
+ * Version: 1.1.1
  """
 
 import networkx as nx
